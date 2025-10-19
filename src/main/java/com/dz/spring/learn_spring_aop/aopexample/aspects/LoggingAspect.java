@@ -1,0 +1,6 @@
+package com.dz.spring.learn_spring_aop.aopexample.aspects;
+
+
+public class LoggingAspect {
+
+}
